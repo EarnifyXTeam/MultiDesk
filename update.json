@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "3.0",
-  "title": "MultiDesk v3.0",
-  "notes": "• Clean 0-profile start\n• Floating 3D Pill Dock\n• Proxy Pool + Auto Timezone/FP Sync\n• Bulk Profile Creator\n• Cookie Vault & Donate Support",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "title": "MultiDesk v1.0",
+  "notes": "• Clean 0-profile start\n• Symmetrical Floating 3D Pill Dock\n• Proxy Pool + Auto Timezone/FP Sync\n• Bulk Profile Creator\n• Cookie Vault & Language Switcher\n• Support / Donate (Paytm QR + Binance)",
   "apkUrl": "https://t.me/EarnifyXAutomationIN"
 }
