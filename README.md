@@ -1,10 +1,12 @@
 <div align="center">
 
+<img src="screenshots/multidesk_logo.png" alt="MultiDesk Logo" width="140" />
+
 # MultiDesk
 
 ### All-in-One 3D Multi-Profile Android Browser
 
-Manage multiple **Facebook, TikTok, Instagram, YouTube, Muse, Claude, Gemini, ChatGPT**, and **custom website** accounts in one lightweight Android app — with **isolated sessions, saved Proxy Pool, Cookie Vault, unique fingerprints, bulk profile creation, and auto-updates.**
+Manage multiple **Facebook, TikTok, Instagram, YouTube, Muse, Claude, Gemini, ChatGPT**, and **custom website** accounts in one lightweight Android app — with **isolated sessions, saved Proxy Pool, Cookie Vault, unique fingerprints, bulk profile creation, and live auto-updates.**
 
 [![Version](https://img.shields.io/badge/Version-3.0-7C3AED?style=for-the-badge)](https://t.me/EarnifyXAutomationIN)
 [![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-10B981?style=for-the-badge)](https://t.me/EarnifyXAutomationIN)
@@ -15,16 +17,36 @@ Manage multiple **Facebook, TikTok, Instagram, YouTube, Muse, Claude, Gemini, Ch
 
 ---
 
+## App Showcase & Screenshots
+
+### Dashboard • Profiles List • Proxy Pool
+<p align="center">
+  <img src="screenshots/01_multidesk_showcase.png" alt="MultiDesk Dashboard, Profiles and Proxy Pool" width="100%" />
+</p>
+
+### How MultiDesk Works (4-Step Demo)
+<p align="center">
+  <img src="screenshots/02_how_it_works_demo.png" alt="How MultiDesk Works Demo" width="100%" />
+</p>
+
+### Splash Screen • Settings & Cookie Vault • Support & Donate
+<p align="center">
+  <img src="screenshots/03_splash_settings_donate.png" alt="MultiDesk Splash, Settings and Donate Screens" width="100%" />
+</p>
+
+---
+
 ## Key Features
 
+- **Floating 3D Pill Dock** — Clean navigation (`Home` • `Profiles` • `( + )` • `Proxy`) with a glowing quick-create button.
 - **Isolated Multi-Profile Browser** — Every account runs inside its own separate cookie & storage profile.
-- **Any Platform or Custom Website** — Built-in quick launch for **Facebook, TikTok, Instagram, YouTube, Muse, Claude, Gemini, ChatGPT**, plus any custom `https://` website URL.
+- **Any Platform or Custom Website** — Quick launch for **Facebook, TikTok, Instagram, YouTube, Muse, Claude, Gemini, ChatGPT**, plus any custom `https://` URL.
 - **Unique Fingerprint per Profile** — Differentiated User-Agent, Screen, CPU/Memory, WebGL, Canvas noise, Audio noise, and **auto-synced Timezone & Language**.
 - **Dedicated Proxy Pool** — Save HTTP / HTTPS / SOCKS5 proxies once and assign them to any profile in one tap (with optional auth).
 - **Portable Cookie Vault** — Import & export cookies in **Universal JSON** (`EditThisCookie` / `Cookie-Editor` format) or raw header format to log in across devices.
 - **Bulk Profile Creator** — Create **1 to 50** isolated profiles at once with automatic round-robin proxy assignment.
-- **Live Dashboard & 3D Pill Dock** — Track **Total, Working, Offline, Proxies, and Cookies** at a glance with a modern floating 3D navigation dock.
-- **Built-in Auto-Update Checker** — Notifies users automatically whenever a new version is released.
+- **Live Dashboard** — Track **Total, Working, Offline, Proxies, and Cookies** at a glance.
+- **Live Auto-Update Checker** — Powered by [`update.json`](update.json) so users are automatically notified of every new release.
 - **100% Free & Local** — All profile data stays on your device. No mandatory subscriptions or locks.
 
 ---
