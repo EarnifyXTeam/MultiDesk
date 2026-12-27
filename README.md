@@ -24,6 +24,11 @@ Manage multiple **Facebook, TikTok, Instagram, YouTube, Muse, Claude, Gemini, Ch
   <img src="screenshots/01_multidesk_showcase.png" alt="MultiDesk Dashboard, Profiles and Proxy Pool" width="100%" />
 </p>
 
+### Bulk Multi-Account Demo (Muse AI • Facebook • Instagram)
+<p align="center">
+  <img src="screenshots/04_bulk_muse_fb_insta.png" alt="MultiDesk Bulk Accounts - Muse AI, Facebook, Instagram" width="100%" />
+</p>
+
 ### How MultiDesk Works (4-Step Demo)
 <p align="center">
   <img src="screenshots/02_how_it_works_demo.png" alt="How MultiDesk Works Demo" width="100%" />
